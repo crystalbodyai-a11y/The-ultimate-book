@@ -1,0 +1,12 @@
+{
+  "name": "The ultimate book",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Book site",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
